@@ -96,7 +96,7 @@ The LCD displays the entry count, exit count, and current occupancy.
 
 ### I2C Module
 
-![]()
+![](i2cmodule.png)
 
 The I2C interface reduces the number of connections required between the Arduino and LCD.
 
