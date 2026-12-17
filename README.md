@@ -46,7 +46,7 @@ The LCD displays the updated information, while the APR33A3 voice module plays t
 
 ## 5. Block Diagram
 
-![](images/block_diagram.jpg)
+![](blockdiagram.png)
 
 The system consists of:
 
