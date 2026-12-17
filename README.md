@@ -79,7 +79,7 @@ The Arduino UNO is based on the ATmega328P microcontroller. It processes the sen
 
 ### IR Sensors
 
-![IR Sensor](images/ir_sensor.jpg)
+![](ir.png)
 
 Two IR sensors are used to detect the movement of people.
 
@@ -90,25 +90,21 @@ The sequence of sensor activation determines the direction of movement.
 
 ### 16×2 LCD Display
 
-![LCD Display](images/16x2_lcd.jpg)
+![](16x2Lcd.png)
 
 The LCD displays the entry count, exit count, and current occupancy.
 
 ### I2C Module
 
-![I2C Module](images/i2c_module.jpg)
+![]()
 
 The I2C interface reduces the number of connections required between the Arduino and LCD.
 
 ### APR33A3 Voice Module
 
-![APR33A3 Voice Module](images/apr33a3_voice_module.jpg)
+![](apr33a3.png)
 
 The APR33A3 is an 8-channel voice recording and playback module. It stores pre-recorded audio messages and plays them when triggered by the Arduino.
-
-### Components Overview
-
-![Hardware Components](images/components.jpg)
 
 ## 7. Pin Connections
 
@@ -127,7 +123,6 @@ The following pin assignments are used in the original Arduino program.
 | 5V | Modules | Power supply |
 | GND | Modules | Common ground |
 
-**Note:** The LCD address used in the program is `0x27`. Verify the actual module connections and power requirements before powering the circuit.
 
 ## 8. Working Principle
 
@@ -223,7 +218,7 @@ The IR sensors and APR33A3 are controlled using standard Arduino digital input/o
 
 The original project source code is available here:
 
-`src/Visitor_Counter.ino`
+`visitor_counter.ino`
 
 The program includes:
 
@@ -235,11 +230,11 @@ The program includes:
 - LCD update function.
 - Voice playback function.
 
-## 14. Project Prototype
+## 14. Project Result
 
 The following image shows the actual working prototype.
 
-![Working Prototype](images/project_prototype.jpg)
+![](r1.png)
 
 The prototype integrates the Arduino UNO, two IR sensors, LCD display, APR33A3 voice module, speaker, and connecting wires.
 
@@ -314,6 +309,3 @@ The project can be enhanced through the following improvements:
 
 **Project:** Visitor Counter with Greetings
 
-**Domain:** Embedded Systems
-
-**Technologies:** Arduino UNO, IR Sensors, I2C, LCD Interfacing, APR33A3 Voice Module.
