@@ -218,7 +218,7 @@ The IR sensors and APR33A3 are controlled using standard Arduino digital input/o
 
 The original project source code is available here:
 
-`visitor_counter.ino`
+`src/visitor_counter.ino`
 
 The program includes:
 
