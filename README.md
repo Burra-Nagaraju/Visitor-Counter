@@ -73,7 +73,7 @@ The system consists of:
 
 ### Arduino UNO
 
-![Arduino UNO](images/arduino_uno_pinout.jpg)
+![](arduino.png)
 
 The Arduino UNO is based on the ATmega328P microcontroller. It processes the sensor inputs and controls the LCD and voice module.
 
